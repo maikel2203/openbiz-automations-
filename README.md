@@ -48,3 +48,45 @@ This project is licensed under the MIT License.
 ---
 
 **Built to make automation accessible to everyone.**
+
+
+# OpenBiz Automations
+
+OpenBiz Automations is an open-source project designed to help small businesses simplify repetitive tasks through automation.
+
+## Features
+
+- Workflow management dashboard
+- Add and delete workflows
+- Activate and deactivate workflows
+- Track workflow statistics
+- Simple and responsive interface
+
+## Technologies
+
+- HTML
+- CSS
+- JavaScript
+- Local Storage
+
+## Getting Started
+
+1. Clone or download this repository.
+2. Open `index.html` in your browser.
+3. Start managing your workflows.
+
+## Project Status
+
+This project is currently in its early development stage.
+
+## Future Plans
+
+- Google Sheets integration
+- Make.com automation templates
+- WhatsApp integration
+- AI-powered tools
+
+## License
+
+MIT License
+
