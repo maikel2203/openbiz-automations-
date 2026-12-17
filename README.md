@@ -1,92 +1,80 @@
 # OpenBiz Automations
 
-**An Open-Source Automation Toolkit for Small Businesses**
+**An open-source workspace for organizing and building business automations.**
 
-OpenBiz Automations is an open-source project designed to help small businesses automate repetitive tasks using artificial intelligence and no-code integrations.
+OpenBiz is being developed to make practical automation more accessible to small businesses, freelancers, and independent entrepreneurs.
 
-## 🎯 Our Mission
+## Current features
 
-Our mission is to make business automation accessible to everyone, especially small business owners and independent entrepreneurs.
+- Responsive workflow dashboard
+- Create, edit, activate, pause, and delete workflow records
+- Search and filter workflows
+- Import and export workflow data as JSON
+- Browser-based persistence using local storage
+- Initial Node.js/Express backend API foundation
 
-## ✨ Planned Features
+## Project structure
 
-- Lead management and organization.
-- Automated customer follow-up workflows.
-- AI-powered marketing content assistance.
-- Ready-to-use automation templates.
-- Activity logging and workflow monitoring.
+```text
+openbiz-automations/
+├── index.html
+├── css/
+│   └── style.css
+├── js/
+│   └── app.js
+└── backend/
+    ├── src/
+    │   ├── app.js
+    │   └── server.js
+    ├── test/
+    ├── package.json
+    ├── .env.example
+    └── README.md
+```
 
-## 🛠️ Technologies
+## Run the dashboard
 
-- HTML
-- CSS
-- JavaScript
-- Make.com
-- Google Sheets API
-- AI integrations
+Open `index.html` in a browser, or serve the repository with a local static server.
 
-## 🚀 Getting Started
+## Run the backend
 
-The project is currently in its early development stage.
+Requirements: Node.js 20+ and npm.
 
-More installation instructions and documentation will be added as development progresses.
+```bash
+cd backend
+npm install
+```
 
-## 🤝 Contributing
+Copy `.env.example` to `.env`, then run:
 
-Contributions are welcome!
+```bash
+npm run dev
+```
 
-You can help by:
-- Reporting bugs.
-- Suggesting new features.
-- Improving documentation.
-- Submitting pull requests.
+Health check: `http://localhost:4000/api/v1/health`
 
-## 📄 License
+Run backend tests:
 
-This project is licensed under the MIT License.
+```bash
+npm test
+```
 
----
+## API status
 
-**Built to make automation accessible to everyone.**
+The backend currently exposes:
 
+- `GET /api/v1/health` — service health check
 
-# OpenBiz Automations
+Google Sheets, WhatsApp, AI services, user authentication, persistent server-side workflow storage, and workflow execution are planned but are not connected yet. The current dashboard saves workflow records in the browser's local storage.
 
-OpenBiz Automations is an open-source project designed to help small businesses simplify repetitive tasks through automation.
+## Security
 
-## Features
+Keep credentials in the backend environment only. Never commit `.env`, OAuth secrets, API keys, refresh tokens, or service-account private keys. Configure `CORS_ORIGINS` with the exact frontend origins before deployment.
 
-- Workflow management dashboard
-- Add and delete workflows
-- Activate and deactivate workflows
-- Track workflow statistics
-- Simple and responsive interface
+## Contributing
 
-## Technologies
-
-- HTML
-- CSS
-- JavaScript
-- Local Storage
-
-## Getting Started
-
-1. Clone or download this repository.
-2. Open `index.html` in your browser.
-3. Start managing your workflows.
-
-## Project Status
-
-This project is currently in its early development stage.
-
-## Future Plans
-
-- Google Sheets integration
-- Make.com automation templates
-- WhatsApp integration
-- AI-powered tools
+Bug reports, feature suggestions, documentation improvements, and pull requests are welcome.
 
 ## License
 
-MIT License
-
+MIT
